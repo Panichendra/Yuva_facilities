@@ -3,13 +3,13 @@ import { Inter, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const inter = Inter({ 
+const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
   display: 'swap',
 })
 
-const playfair = Playfair_Display({ 
+const playfair = Playfair_Display({
   subsets: ['latin'],
   variable: '--font-playfair',
   display: 'swap',
@@ -18,6 +18,9 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: 'Yuva Security and Facility Management Services | Integrated Solutions',
   description: 'Premium facility management and security services. PSARA Licensed, providing security, housekeeping, electrical maintenance, plumbing, fire safety, and technical facility management across India.',
+  verification: {
+    google: '9l87k4I23Hf9ZdEkagGvhBYqZ2EPL4or16FrKFUPGQg'
+  },
   keywords: ['facility management', 'security services', 'housekeeping', 'electrical maintenance', 'PSARA licensed', 'corporate services', 'India'],
   authors: [{ name: 'Yuva Security and Facility Management Services' }],
   openGraph: {
