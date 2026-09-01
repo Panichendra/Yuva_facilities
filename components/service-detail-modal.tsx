@@ -43,7 +43,7 @@ const detailedServices: ServiceDetail[] = [
     title: "Housekeeping Services",
     tagline: "Professional cleaning and sanitation standards for high-traffic environments.",
     description: "We deliver premium housekeeping and janitorial services that focus on high hygiene standards, presentation, and occupant health. Our staff use eco-friendly cleaning agents, modern machinery, and structured checklist-based schedules to maintain common areas, corporate floors, and residential facilities.",
-    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80",
+    image: "/House-keeping.jpg",
     icon: Sparkles,
     color: "from-cyan-500/20 to-cyan-600/20",
     features: [
@@ -309,7 +309,7 @@ export function ServiceDetailModal({
                     <img
                       src={activeService.image}
                       alt={activeService.title}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-cover object-top"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                   </div>

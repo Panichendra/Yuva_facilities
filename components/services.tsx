@@ -19,7 +19,7 @@ const services = [
     id: "02",
     title: "Housekeeping Services",
     description: "Structured housekeeping services focused on cleanliness, hygiene, presentation, and occupant comfort across residential and commercial properties.",
-    image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
+    image: "/House-keeping.jpg",
     icon: Sparkles,
     color: "from-cyan-500/20 to-cyan-600/20",
   },
@@ -204,7 +204,7 @@ export function Services() {
                   >
                     {/* Background Image */}
                     <div
-                      className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                      className="absolute inset-0 bg-cover bg-top transition-transform duration-700 group-hover:scale-110"
                       style={{ backgroundImage: `url('${service.image}')` }}
                     />
                     <div className={`absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent opacity-90 group-hover:opacity-80 transition-opacity duration-500`} />

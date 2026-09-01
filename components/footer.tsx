@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion, useInView } from "framer-motion"
 import { useRef } from "react"
-import { Facebook, Linkedin, Instagram, MapPin, Phone, Mail, ArrowUpRight } from "lucide-react"
+import { Linkedin, Instagram, MapPin, Phone, Mail, ArrowUpRight } from "lucide-react"
 
 const footerLinks = {
   main: [
@@ -24,8 +24,7 @@ const footerLinks = {
 }
 
 const socialLinks = [
-  { name: "Facebook", icon: Facebook, href: "#" },
-  { name: "LinkedIn", icon: Linkedin, href: "#" },
+  { name: "LinkedIn", icon: Linkedin, href: "https://www.linkedin.com/company/yuva-security-and-facility-management-services-private-limited/" },
   { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/yuva_facilities" },
 ]
 
@@ -67,6 +66,8 @@ export function Footer() {
                   <motion.a
                     key={social.name}
                     href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     aria-label={social.name}
                     initial={{ opacity: 0, scale: 0 }}
                     animate={isInView ? { opacity: 1, scale: 1 } : {}}
